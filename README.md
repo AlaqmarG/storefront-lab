@@ -61,13 +61,20 @@ cd store-manager-ai && python agent.py
 - The scores are LLM self-reports. There is no real user data, so this says nothing about real shopper behaviour or conversion.
 - Only three event types are logged: click, add to cart and checkout.
 - `requirements.txt` pins `google-genai==1.2.0` while `pyproject.toml` asks for `>=1.59.0`. I have not resolved this.
-- There is no LICENSE file.
 
 ## Team
 
-Built by four of us at UofTHacks 13. Commit counts: Alaqmar Gandhi 39, Hilary He 23, Timothy Leung 9, Loic Wedji 1.
+Built by four of us at UofTHacks 13.
 
 - [Timothy Leung](https://devpost.com/leungt30)
 - [Loic Wedji](https://devpost.com/loicwedji)
 - [Hilary He](https://devpost.com/hilaryhe1012)
 - [Alaqmar Gandhi](https://devpost.com/alaqmargandhi)
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues as described in [SECURITY.md](SECURITY.md).
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
